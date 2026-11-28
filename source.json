@@ -333,6 +333,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.2.13-pre",
+          "date": "2026-11-28T12:02:10Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.2.13-pre/Cobo-1.2.13-pre-unsigned.ipa",
+          "size": 21860122,
+          "minOSVersion": "17.0",
+          "buildVersion": "10150",
+          "localizedDescription": "## Cobo v1.2.13-pre\n\nversionCode 10150 / versionName 1.2.13-pre\n\n- 修复微博账号收藏报错与微博收藏列表显示为空的问题，并在收藏或取消收藏后即时同步状态 (0400fa1)\n- 改为原生风格底部轻提示并固定显示位置，修复保存图片无提示、重复弹窗及返回时位置跳动的问题 (0400fa1)\n- 支持自动保存最近 100 条浏览微博的文字与图片快照，在历史与详情页标识已删除微博并支持离线回看 (0400fa1)\n- 补强信息流广告识别并拦截关注流中未关注账号的硬塞推广 (2a7d6a9)\n"
+        },
+        {
           "version": "1.2.12-pre",
           "date": "2026-11-28T03:16:05Z",
           "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.2.12-pre/Cobo-1.2.12-pre-unsigned.ipa",
