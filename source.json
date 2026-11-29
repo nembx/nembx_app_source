@@ -333,6 +333,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.2.14-pre",
+          "date": "2026-11-29T14:10:30Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.2.14-pre/Cobo-1.2.14-pre-unsigned.ipa",
+          "size": 22059331,
+          "minOSVersion": "17.0",
+          "buildVersion": "10151",
+          "localizedDescription": "## Cobo v1.2.14-pre\n\nversionCode 10151 / versionName 1.2.14-pre\n\n- 支持前台未读轮询与后台消息通知提醒，消息页可选合并展示通知与私信标签，并扩展底栏常驻球与个人页快捷设置搜索 (b855d43)\n- 修复超九图列表补齐、跨清晰度头像闪灰及历史记录残缺标签解析异常，并优化返回背景模糊过渡 (b855d43)\n- 补齐折叠屏与宽屏设备双栏模式的开栏、切栏、退场与预测性返回过渡动画，随窗口宽度变化即时切换 (b855d43)\n- 非倒序模式下刷新出新内容时改用淡出淡入替换新批次后再收起刷新提示，倒序浏览维持原地增量刷新 (5864827)\n"
+        },
+        {
           "version": "1.2.13-pre",
           "date": "2026-11-28T12:02:10Z",
           "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.2.13-pre/Cobo-1.2.13-pre-unsigned.ipa",
