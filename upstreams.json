@@ -131,10 +131,10 @@
       "description": "第三方微博客户端，支持浏览推荐与关注时间线、搜索热搜、发布图文、查看评论与私信，以及切换多个账号。此软件源也收录 iOS 预览版。项目与下载来自 https://github.com/Costben/COBO 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo.png?v=640146a857f0c08b",
       "lastRelease": {
-        "tag": "v1.2.15-pre",
-        "assetId": 813707184,
-        "updatedAt": "2026-11-30T17:29:57Z",
-        "size": 22279699
+        "tag": "v1.2.17-pre",
+        "assetId": 815368580,
+        "updatedAt": "2026-12-01T02:10:53Z",
+        "size": 22282879
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/Costben/COBO/HEAD/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
