@@ -385,6 +385,25 @@
           "NSPhotoLibraryUsageDescription": "选择图片用于发布微博、评论、私信或更换头像"
         }
       }
+    },
+    {
+      "name": "cobo_swift",
+      "bundleIdentifier": "com.cobo.app.native",
+      "developerName": "nembx",
+      "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
+      "localizedDescription": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-01T07:26:23Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.0/cobo_swift-unsigned.ipa",
+          "size": 1399360,
+          "minOSVersion": "17.0",
+          "buildVersion": "17",
+          "localizedDescription": "## 信息流\n\n- 首页左上角新增「继续上次浏览」。冷启动后可回到上次浏览的频道和微博。如果在新列表中找不到那条微博，会打开保存的正文。\n- 长按首页卡片可隐藏单条微博、屏蔽作者或添加关键词。规则按账号保存在本机，可在「我 → 信息流屏蔽」撤销。\n- 冷启动先展示已有缓存，再联网刷新。从后台切回时保留当前内容。\n\n## 消息与界面\n\n- 「消息 → 互动消息」新增收到的评论、回复，以及微博和评论中的 @。登录后可查看，内容取决于微博桌面接口的访问权限。\n- 底栏和圆钮对齐。iOS 26 使用系统液态玻璃过渡收起及展开底栏。\n- 评论区没有可展示的评论时隐藏「重试」按钮和提示，重新打开微博即可再次加载。\n\n## 本次推送的提交\n\n- feat(ios): 发布 1.8.0，新增续读、信息流屏蔽和互动消息 (`1eae3ac`)\n\n---\n\niOS 17+ · 版本 1.8.0 · 提交 `1eae3ac`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        }
+      ]
     }
   ],
   "news": []

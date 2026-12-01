@@ -141,6 +141,26 @@
         "path": "assets/cobo.png",
         "bundleIdentifier": "com.cobo.app"
       }
+    },
+    {
+      "repo": "nembx/cobo_swift",
+      "assetPattern": "cobo_swift-unsigned.ipa",
+      "name": "cobo_swift",
+      "developer": "nembx",
+      "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
+      "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
+      "lastRelease": {
+        "tag": "v1.8.0",
+        "assetId": 816271105,
+        "updatedAt": "2026-12-01T07:26:22Z",
+        "size": 1399360
+      },
+      "iconSource": {
+        "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+        "path": "assets/cobo-swift.png",
+        "bundleIdentifier": "com.cobo.app.native"
+      }
     }
   ]
 }
