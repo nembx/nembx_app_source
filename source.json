@@ -342,6 +342,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.1",
+          "date": "2026-12-01T10:21:57Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.1/cobo_swift-unsigned.ipa",
+          "size": 1404743,
+          "minOSVersion": "17.0",
+          "buildVersion": "20",
+          "localizedDescription": "## 底栏\n\n- 修复展开时底栏胶囊被压扁的问题。标签按系统尺寸布局，两侧圆钮保持对齐。\n- iOS 26 保留原生液态玻璃的收展缩放，以及按压和横拖反馈。\n\n## 本次推送的提交\n\n- fix(ios): 稳定切回已滚动首页时的双击刷新 (`2f992d2`)\n\n---\n\niOS 17+ · 版本 1.8.1 · 提交 `2f992d2`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.0",
           "date": "2026-12-01T07:26:23Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.0/cobo_swift-unsigned.ipa",
