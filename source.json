@@ -342,6 +342,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.4",
+          "date": "2026-12-02T06:41:58Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.4/cobo_swift-unsigned.ipa",
+          "size": 1407944,
+          "minOSVersion": "17.0",
+          "buildVersion": "25",
+          "localizedDescription": "## 信息流和评论\n\n- 加强信息流圆角卡片的边界，浅色和深色模式下都能区分每条微博。\n- 恢复评论和楼中楼的独立圆角卡片。\n- 修正底栏对齐 UI 测试，使用选中标签按钮的位置与「+」按钮比较。\n\n## 本次推送的提交\n\n- fix(ios): 恢复信息流和评论的圆角卡片层次 (`426b251`)\n\n---\n\niOS 17+ · 版本 1.8.4 · 提交 `426b251`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.2",
           "date": "2026-12-02T02:27:07Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.2/cobo_swift-unsigned.ipa",
