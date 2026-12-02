@@ -342,6 +342,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.5",
+          "date": "2026-12-02T11:30:28Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.5/cobo_swift-unsigned.ipa",
+          "size": 1342702,
+          "minOSVersion": "17.0",
+          "buildVersion": "27",
+          "localizedDescription": "## 原生底栏\n\n- 整条底栏改用系统标签栏。iOS 26 及以上由系统处理液态玻璃、滚动收起和展开；旧版 iOS 保持标准原生标签栏。\n- 保留标签排序和「发现」或「本地收藏」快捷入口，发微博按钮移到首页右上角。\n- 时间线使用系统下拉刷新，不再使用旧底栏的自定义双击刷新和回顶按钮。\n\n## 本次推送的提交\n\n- test(ios): 修正原生底栏迁移后的 UI 测试 (`4d4c3fa`)\n\n---\n\niOS 17+ · 版本 1.8.5 · 提交 `4d4c3fa`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.4",
           "date": "2026-12-02T06:41:58Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.4/cobo_swift-unsigned.ipa",

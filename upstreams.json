@@ -130,10 +130,10 @@
       "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "lastRelease": {
-        "tag": "v1.8.4",
-        "assetId": 820982243,
-        "updatedAt": "2026-12-02T06:41:57Z",
-        "size": 1407944
+        "tag": "v1.8.5",
+        "assetId": 821948990,
+        "updatedAt": "2026-12-02T11:30:27Z",
+        "size": 1342702
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
