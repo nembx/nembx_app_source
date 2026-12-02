@@ -342,6 +342,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.2",
+          "date": "2026-12-02T02:27:07Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.2/cobo_swift-unsigned.ipa",
+          "size": 1400133,
+          "minOSVersion": "17.0",
+          "buildVersion": "22",
+          "localizedDescription": "## 底栏\n\n- 修复 iOS 26 上底栏标签被玻璃效果遮挡、滚动时背景透出导致图标和文字难以辨认的问题。\n- 固定展开和收起状态的底栏布局尺寸，避免底栏背景变形或覆盖页面内容。\n- 移除左侧快捷按钮的长按菜单，点按直接打开设置中选定的「搜索与发现」或「本地收藏」。\n\n## 本次推送的提交\n\n- fix(ios): 移除底栏快捷按钮的长按菜单 (`fd7f88a`)\n\n---\n\niOS 17+ · 版本 1.8.2 · 提交 `fd7f88a`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.1",
           "date": "2026-12-01T10:21:57Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.1/cobo_swift-unsigned.ipa",
