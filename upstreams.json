@@ -9,10 +9,10 @@
       "description": "使用 SwiftUI 开发的第三方哔哩哔哩客户端，支持首页推荐、动态、视频播放、弹幕与二维码登录。项目与下载来自 https://github.com/Rone89/cilicili 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cilicili.png?v=4cdcfd3f20a2d18a",
       "lastRelease": {
-        "tag": "v2.0.1",
-        "assetId": 826512157,
-        "updatedAt": "2026-12-03T09:38:45Z",
-        "size": 27768231
+        "tag": "v2.0.2",
+        "assetId": 841117534,
+        "updatedAt": "2026-12-06T13:50:02Z",
+        "size": 27564242
       },
       "subtitle": "第三方哔哩哔哩客户端，支持视频、动态与弹幕",
       "iconSource": {
