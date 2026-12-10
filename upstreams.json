@@ -140,6 +140,27 @@
         "path": "assets/cobo-swift.png",
         "bundleIdentifier": "com.cobo.app.native"
       }
+    },
+    {
+      "repo": "liuliuya2333/LiLite",
+      "assetPattern": "*-unsigned.ipa",
+      "latestOnly": true,
+      "name": "轻哩 LiLite",
+      "developer": "liuliuya2333",
+      "subtitle": "第三方哔哩哔哩客户端，支持视频、弹幕与主题装扮",
+      "description": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端，使用 SwiftUI 原生开发，支持视频播放、弹幕、动态、评论、推荐过滤、竖屏刷视频和主题装扮。项目与下载来自 https://github.com/liuliuya2333/LiLite 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/lilite.png?v=2e124b675209bb00",
+      "lastRelease": {
+        "tag": "v1.0.70",
+        "assetId": 856634730,
+        "updatedAt": "2026-12-09T18:18:48Z",
+        "size": 37697627
+      },
+      "iconSource": {
+        "url": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+        "path": "assets/lilite.png",
+        "bundleIdentifier": "com.liuliuya.PiliNative"
+      }
     }
   ]
 }
