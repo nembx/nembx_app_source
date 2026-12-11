@@ -151,10 +151,10 @@
       "description": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端，使用 SwiftUI 原生开发，支持视频播放、弹幕、动态、评论、推荐过滤、竖屏刷视频和主题装扮。项目与下载来自 https://github.com/liuliuya2333/LiLite 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/lilite.png?v=2e124b675209bb00",
       "lastRelease": {
-        "tag": "v1.0.71",
-        "assetId": 863159118,
-        "updatedAt": "2026-12-11T01:25:58Z",
-        "size": 37794235
+        "tag": "v1.0.72",
+        "assetId": 865826545,
+        "updatedAt": "2026-12-11T14:49:52Z",
+        "size": 38264595
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
