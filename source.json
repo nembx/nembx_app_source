@@ -351,6 +351,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.7",
+          "date": "2026-12-12T17:24:45Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.7/cobo_swift-unsigned.ipa",
+          "size": 1376674,
+          "minOSVersion": "17.0",
+          "buildVersion": "35",
+          "localizedDescription": "## 前台刷新与底栏稳定性修复\n\n- 从其他应用或锁屏返回后，自动刷新首页信息流。\n- 修复应用首次进入前台时误触发重复刷新的情况。\n- 改进自定义底栏状态恢复，并修复切换标签后的信息流刷新问题。\n\n## 本次推送的提交\n\n- release(ios): prepare version 1.8.7 (`5260e44`)\n\n---\n\niOS 17+ · 版本 1.8.7 · 提交 `5260e44`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.6",
           "date": "2026-12-03T10:51:38Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.6/cobo_swift-unsigned.ipa",
