@@ -351,6 +351,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.9",
+          "date": "2026-12-14T08:03:43Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.9/cobo_swift-unsigned.ipa",
+          "size": 1389258,
+          "minOSVersion": "17.0",
+          "buildVersion": "38",
+          "localizedDescription": "## 底栏与搜索体验修复\n\n- 修复 iOS 26 底栏收缩后回顶按钮未对齐的问题。\n- 恢复底栏玻璃的系统配色，随浅色和深色模式变化。\n- 修复发现页关闭搜索时，搜索框与热榜之间出现空白并跳动的问题。\n\n## 本次推送的提交\n\n- fix(ios): expose Discover close button only while searching (`0261260`)\n\n---\n\niOS 17+ · 版本 1.8.9 · 提交 `0261260`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.8",
           "date": "2026-12-14T04:27:50Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.8/cobo_swift-unsigned.ipa",
