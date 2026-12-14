@@ -130,10 +130,10 @@
       "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "lastRelease": {
-        "tag": "v1.8.7",
-        "assetId": 871057291,
-        "updatedAt": "2026-12-12T17:24:44Z",
-        "size": 1376674
+        "tag": "v1.8.8",
+        "assetId": 877802215,
+        "updatedAt": "2026-12-14T04:27:48Z",
+        "size": 1376676
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -151,10 +151,10 @@
       "description": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端，使用 SwiftUI 原生开发，支持视频播放、弹幕、动态、评论、推荐过滤、竖屏刷视频和主题装扮。项目与下载来自 https://github.com/liuliuya2333/LiLite 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/lilite.png?v=2e124b675209bb00",
       "lastRelease": {
-        "tag": "v1.0.74",
-        "assetId": 869128831,
-        "updatedAt": "2026-12-12T07:43:57Z",
-        "size": 38807774
+        "tag": "v1.0.77",
+        "assetId": 877876839,
+        "updatedAt": "2026-12-14T04:53:16Z",
+        "size": 39887499
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
