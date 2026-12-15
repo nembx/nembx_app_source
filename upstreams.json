@@ -9,10 +9,10 @@
       "description": "使用 SwiftUI 开发的第三方哔哩哔哩客户端，支持首页推荐、动态、视频播放、弹幕与二维码登录。项目与下载来自 https://github.com/Rone89/cilicili 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cilicili.png?v=4cdcfd3f20a2d18a",
       "lastRelease": {
-        "tag": "v2.1.1",
-        "assetId": 866656780,
-        "updatedAt": "2026-12-11T18:24:12Z",
-        "size": 22859361
+        "tag": "v2.2",
+        "assetId": 882036813,
+        "updatedAt": "2026-12-14T22:20:40Z",
+        "size": 23431682
       },
       "subtitle": "第三方哔哩哔哩客户端，支持视频、动态与弹幕",
       "iconSource": {
@@ -130,10 +130,10 @@
       "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "lastRelease": {
-        "tag": "v1.8.9",
-        "assetId": 878531623,
-        "updatedAt": "2026-12-14T08:03:41Z",
-        "size": 1389258
+        "tag": "v1.8.10",
+        "assetId": 883267654,
+        "updatedAt": "2026-12-15T04:27:26Z",
+        "size": 1398162
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
