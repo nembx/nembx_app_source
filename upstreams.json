@@ -9,10 +9,10 @@
       "description": "使用 SwiftUI 开发的第三方哔哩哔哩客户端，支持首页推荐、动态、视频播放、弹幕与二维码登录。项目与下载来自 https://github.com/Rone89/cilicili 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cilicili.png?v=4cdcfd3f20a2d18a",
       "lastRelease": {
-        "tag": "v2.2.1",
-        "assetId": 885442050,
-        "updatedAt": "2026-12-15T14:12:49Z",
-        "size": 23607783
+        "tag": "v2.2.2",
+        "assetId": 891463243,
+        "updatedAt": "2026-12-16T16:51:18Z",
+        "size": 24729521
       },
       "subtitle": "第三方哔哩哔哩客户端，支持视频、动态与弹幕",
       "iconSource": {
@@ -151,10 +151,10 @@
       "description": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端，使用 SwiftUI 原生开发，支持视频播放、弹幕、动态、评论、推荐过滤、竖屏刷视频和主题装扮。项目与下载来自 https://github.com/liuliuya2333/LiLite 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/lilite.png?v=2e124b675209bb00",
       "lastRelease": {
-        "tag": "v1.0.79",
-        "assetId": 886666413,
-        "updatedAt": "2026-12-15T19:03:12Z",
-        "size": 40071096
+        "tag": "v1.0.80",
+        "assetId": 889698696,
+        "updatedAt": "2026-12-16T09:35:28Z",
+        "size": 40195621
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
