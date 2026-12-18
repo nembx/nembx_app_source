@@ -196,6 +196,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/jlive.png?v=35ce3bbfdcd1c276",
       "versions": [
         {
+          "version": "0.7.9",
+          "date": "2026-12-18T17:27:25Z",
+          "downloadURL": "https://github.com/nembx/JLive/releases/download/v0.7.9/JLive-0.7.9.ipa",
+          "size": 14735881,
+          "minOSVersion": "17.0",
+          "buildVersion": "16",
+          "localizedDescription": "## 更新内容\n\n- 发布 0.7.9：修复抖音应用内扫码与 App 确认登录，支持分享口令与短链打开直播间 (de53110)\n\n## 安装\n\nIPA 没有签名，需要用 AltStore、SideStore、Sideloadly 或 TrollStore 等工具自行签名后安装。\n"
+        },
+        {
           "version": "0.7.8",
           "date": "2026-12-08T14:46:41Z",
           "downloadURL": "https://github.com/nembx/JLive/releases/download/v0.7.8/JLive-0.7.8.ipa",
