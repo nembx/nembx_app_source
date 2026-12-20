@@ -70,10 +70,10 @@
       "description": "原生 iPhone、iPad 和 Mac 视频播放器，支持 Bangumi 搜索与追番、多视频源及规则订阅、离线收藏与观看历史、DanDanPlay 弹幕、画中画和 AirPlay。基于 Cezzu 开源代码开发，项目与下载来自 https://github.com/nembx/tube 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/tube.png?v=c00a30e48feaf84b",
       "lastRelease": {
-        "tag": "v0.3.12",
-        "assetId": 799706596,
-        "updatedAt": "2026-11-27T08:50:35Z",
-        "size": 7715933
+        "tag": "v0.3.13",
+        "assetId": 909595042,
+        "updatedAt": "2026-12-20T07:45:55Z",
+        "size": 7723242
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/tube/HEAD/app/Tube-iOS/Sources/Assets.xcassets/AppIcon.appiconset/icon-light.png",
@@ -130,10 +130,10 @@
       "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "lastRelease": {
-        "tag": "v1.8.10",
-        "assetId": 883267654,
-        "updatedAt": "2026-12-15T04:27:26Z",
-        "size": 1398162
+        "tag": "v1.8.11",
+        "assetId": 909364133,
+        "updatedAt": "2026-12-20T06:26:13Z",
+        "size": 1425737
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",

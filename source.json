@@ -78,6 +78,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/tube.png?v=c00a30e48feaf84b",
       "versions": [
         {
+          "version": "0.3.13",
+          "date": "2026-12-20T07:45:56Z",
+          "downloadURL": "https://github.com/nembx/tube/releases/download/v0.3.13/Tube-0.3.13-ios-unsigned.ipa",
+          "size": 7723242,
+          "minOSVersion": "17.0",
+          "buildVersion": "42",
+          "localizedDescription": "## 更新内容\n\n### 变更\n\n- 统一窄屏番剧宫格列数切换：分区列表页（「热门番组」、各标签「查看全部」）与搜索结果页\n  接入与追番页一致的右上角三列 / 两列切换开关，共用同一份持久化设置。\n- 登录 Bangumi 后，手机与宽屏追番页默认显示「在看」，可随时切回「全部」或其他收藏状态；\n  空分类下也保留「在看」与「全部」筛选入口，未登录时仍显示全部本地收藏。\n\n### 修复\n\n- 修复窄屏分区页与搜索页骨架屏始终显示两列、加载完成后跳成三列的问题；骨架屏现在严格\n  跟随当前宫格列数与行距，并按列数补满整行占位卡（首屏与分页加载均对齐），卡片标题第二行\n  占位改为按卡宽比例缩放。\n\n## 安装说明\n\n- `*-ios-unsigned.ipa`：未签名，安装前需自行签名（如 Sideloadly / AltStore / 自己的开发者证书）。\n- `*-macos.dmg`：本地 ad-hoc 签名、未公证。首次打开若被拦截，在「系统设置 → 隐私与安全性」里允许，或执行 `xattr -dr com.apple.quarantine /Applications/Tube.app`。\n\n\n**Full Changelog**: https://github.com/nembx/tube/compare/v0.3.12...v0.3.13"
+        },
+        {
           "version": "0.3.12",
           "date": "2026-11-27T08:50:36Z",
           "downloadURL": "https://github.com/nembx/tube/releases/download/v0.3.12/Tube-0.3.12-ios-unsigned.ipa",
@@ -359,6 +368,15 @@
       "localizedDescription": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
+        {
+          "version": "1.8.11",
+          "date": "2026-12-20T06:26:14Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.11/cobo_swift-unsigned.ipa",
+          "size": 1425737,
+          "minOSVersion": "17.0",
+          "buildVersion": "43",
+          "localizedDescription": "## 首页信息流、回顶对齐与卡片样式修复\n\n- 实时读取原生底栏缩起后的圆钮几何，使右侧圆形「回到顶部」按钮与左侧缩起底栏严格水平对齐且尺寸对称。\n- 切换「推荐／关注」频道不再触发刷新，保留各频道已加载列表；支持双击底部「微博」标签或当前频道分段触发手动刷新，保留重返前台时的自动刷新。\n- 修复信息流卡片外层修饰导致列表分组底色与无分隔线失效的问题，恢复浅色与深色模式下的卡片层次、引用块对比度与底部操作分隔线。\n\n## 本次推送的提交\n\n- fix(ios): align compact tab accessory and search drawer (`1e86154`)\n- release(ios): prepare version 1.8.8 (`bbfffac`)\n- merge: resolve 1.8.9 conflicts (`25024bd`)\n- Merge remote-tracking branch 'origin/main' (`5c2e12c`)\n- release(ios): fix scroll-to-top alignment, feed refresh, and cards in 1.8.11 (`b974ae3`)\n\n---\n\niOS 17+ · 版本 1.8.11 · 提交 `b974ae3`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
         {
           "version": "1.8.10",
           "date": "2026-12-15T04:27:28Z",
