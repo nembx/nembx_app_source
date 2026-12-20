@@ -369,6 +369,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
       "versions": [
         {
+          "version": "1.8.12",
+          "date": "2026-12-20T15:29:20Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.12/cobo_swift-unsigned.ipa",
+          "size": 1445011,
+          "minOSVersion": "17.0",
+          "buildVersion": "44",
+          "localizedDescription": "## 信息流滚动性能、回顶按钮响应与评论区翻页修复\n\n- 优化信息流卡片渲染与图片/表情管线：移除卡片整树离屏阴影与列表项多余布局测量，隔离滚动与底栏几何状态并改为后台并行解码与同步缓存命中，提升滑动帧率。\n- 以 `CALayer` KVO 监听替代底栏 30fps 轮询，并在系统底栏开始收起时立即切入紧凑态，显著缩短「回到顶部」按钮出现延迟。\n- 修复评论区、楼中楼与转发列表滑到底部后误报「载入失败」的问题：首屏已达总条数或单页上限时不再发多余翻页请求，正确结束尾页空响应，同时保留真实错误与登录失效提示。\n\n## 本次推送的提交\n\n- release(ios): improve feed scroll, top button latency, and comment pagination in 1.8.12 (`e58968e`)\n\n---\n\niOS 17+ · 版本 1.8.12 · 提交 `e58968e`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
           "version": "1.8.11",
           "date": "2026-12-20T06:26:14Z",
           "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.11/cobo_swift-unsigned.ipa",
