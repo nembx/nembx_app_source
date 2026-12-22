@@ -128,11 +128,11 @@
       "developer": "nembx",
       "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
       "description": "原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。应用现名 Vei，项目与下载来自 https://github.com/nembx/Vei 。",
-      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=f58497612e7f8012",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=b0668cc4386967d5",
       "lastRelease": {
         "tag": "v2.0.0",
         "assetId": 916533391,
-        "updatedAt": "2026-12-21T15:32:51Z",
+        "updatedAt": "2026-12-21T15:32:50Z",
         "size": 5750297
       },
       "iconSource": {

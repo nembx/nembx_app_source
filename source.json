@@ -366,7 +366,7 @@
       "developerName": "nembx",
       "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
       "localizedDescription": "原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。应用现名 Vei，项目与下载来自 https://github.com/nembx/Vei 。",
-      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=f58497612e7f8012",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=b0668cc4386967d5",
       "versions": [
         {
           "version": "2.0.0",
@@ -374,8 +374,8 @@
           "downloadURL": "https://github.com/nembx/Vei/releases/download/v2.0.0/Vei-unsigned.ipa",
           "size": 5750297,
           "minOSVersion": "17.0",
-          "buildVersion": "1",
-          "localizedDescription": "## 品牌焕新与评论区空态修复\n\n- 应用正式更名为 Vei，并启用全新浅色、深色及着色模式图标。原有 Bundle ID 与本地数据目录保持不变，覆盖安装可延续收藏、历史、稍后再看和屏蔽规则。\n- 修复评论区、楼中楼与转发列表无内容时误报载入失败或显示重试的问题，同时保留真实网络错误与登录失效提示。\n\niOS 17+ · 版本 2.0.0 · Build 1\n\nIPA 未签名，需自行签名安装。"
+          "buildVersion": "45",
+          "localizedDescription": "## 品牌焕新与评论区空态修复\n\n- 应用正式更名为 **Vei**（原 `cobo_swift`），并启用全新浅色、深色及着色模式应用图标；保留原有 Bundle ID 与本地数据目录，覆盖安装可直接延续收藏、历史、稍后再看与屏蔽规则。\n- 修复微博评论区（热门 / 最新）、楼中楼与转发列表在没有内容时首屏误报「载入失败」或显示「重试」的问题，正确展示空状态提示，同时保留真实网络错误与登录失效提示。\n\n## 本次推送的提交\n\n- release(ios): rename app to Vei, update app icon, and fix empty comments in 2.0.0 (`f584976`)\n\n---\n\niOS 17+ · 版本 2.0.0 · 提交 `f584976`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
         }
       ]
     },
