@@ -122,24 +122,25 @@
       }
     },
     {
-      "repo": "nembx/cobo_swift",
-      "assetPattern": "cobo_swift-unsigned.ipa",
-      "name": "cobo_swift",
+      "repo": "nembx/Vei",
+      "assetPattern": "Vei-unsigned.ipa",
+      "name": "Vei",
       "developer": "nembx",
       "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
-      "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
-      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=b0668cc4386967d5",
+      "description": "原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。应用现名 Vei，项目与下载来自 https://github.com/nembx/Vei 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=f58497612e7f8012",
       "lastRelease": {
-        "tag": "v1.8.12",
-        "assetId": 911280933,
-        "updatedAt": "2026-12-20T15:29:18Z",
-        "size": 1445011
+        "tag": "v2.0.0",
+        "assetId": 916533391,
+        "updatedAt": "2026-12-21T15:32:51Z",
+        "size": 5750297
       },
       "iconSource": {
-        "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-        "path": "assets/cobo-swift.png",
+        "url": "https://raw.githubusercontent.com/nembx/Vei/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+        "path": "assets/vei.png",
         "bundleIdentifier": "com.cobo.app.native"
-      }
+      },
+      "latestOnly": true
     },
     {
       "repo": "liuliuya2333/LiLite",

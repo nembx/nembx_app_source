@@ -361,120 +361,21 @@
       ]
     },
     {
-      "name": "cobo_swift",
+      "name": "Vei",
       "bundleIdentifier": "com.cobo.app.native",
       "developerName": "nembx",
       "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
-      "localizedDescription": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
-      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=b0668cc4386967d5",
+      "localizedDescription": "原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。应用现名 Vei，项目与下载来自 https://github.com/nembx/Vei 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=f58497612e7f8012",
       "versions": [
         {
-          "version": "1.8.12",
-          "date": "2026-12-20T15:29:20Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.12/cobo_swift-unsigned.ipa",
-          "size": 1445011,
+          "version": "2.0.0",
+          "date": "2026-12-21T15:32:51Z",
+          "downloadURL": "https://github.com/nembx/Vei/releases/download/v2.0.0/Vei-unsigned.ipa",
+          "size": 5750297,
           "minOSVersion": "17.0",
-          "buildVersion": "44",
-          "localizedDescription": "## 信息流滚动性能、回顶按钮响应与评论区翻页修复\n\n- 优化信息流卡片渲染与图片/表情管线：移除卡片整树离屏阴影与列表项多余布局测量，隔离滚动与底栏几何状态并改为后台并行解码与同步缓存命中，提升滑动帧率。\n- 以 `CALayer` KVO 监听替代底栏 30fps 轮询，并在系统底栏开始收起时立即切入紧凑态，显著缩短「回到顶部」按钮出现延迟。\n- 修复评论区、楼中楼与转发列表滑到底部后误报「载入失败」的问题：首屏已达总条数或单页上限时不再发多余翻页请求，正确结束尾页空响应，同时保留真实错误与登录失效提示。\n\n## 本次推送的提交\n\n- release(ios): improve feed scroll, top button latency, and comment pagination in 1.8.12 (`e58968e`)\n\n---\n\niOS 17+ · 版本 1.8.12 · 提交 `e58968e`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.11",
-          "date": "2026-12-20T06:26:14Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.11/cobo_swift-unsigned.ipa",
-          "size": 1425737,
-          "minOSVersion": "17.0",
-          "buildVersion": "43",
-          "localizedDescription": "## 首页信息流、回顶对齐与卡片样式修复\n\n- 实时读取原生底栏缩起后的圆钮几何，使右侧圆形「回到顶部」按钮与左侧缩起底栏严格水平对齐且尺寸对称。\n- 切换「推荐／关注」频道不再触发刷新，保留各频道已加载列表；支持双击底部「微博」标签或当前频道分段触发手动刷新，保留重返前台时的自动刷新。\n- 修复信息流卡片外层修饰导致列表分组底色与无分隔线失效的问题，恢复浅色与深色模式下的卡片层次、引用块对比度与底部操作分隔线。\n\n## 本次推送的提交\n\n- fix(ios): align compact tab accessory and search drawer (`1e86154`)\n- release(ios): prepare version 1.8.8 (`bbfffac`)\n- merge: resolve 1.8.9 conflicts (`25024bd`)\n- Merge remote-tracking branch 'origin/main' (`5c2e12c`)\n- release(ios): fix scroll-to-top alignment, feed refresh, and cards in 1.8.11 (`b974ae3`)\n\n---\n\niOS 17+ · 版本 1.8.11 · 提交 `b974ae3`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.10",
-          "date": "2026-12-15T04:27:28Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.10/cobo_swift-unsigned.ipa",
-          "size": 1398162,
-          "minOSVersion": "17.0",
-          "buildVersion": "39",
-          "localizedDescription": "## 首页信息流与底栏修复\n\n- 恢复「推荐／关注」分段控件的原生浅色和深色外观。\n- 改进下拉刷新和从后台返回时的首页刷新；请求失败时保留已加载的微博。\n- 在支持收起底栏的 iPhone 上，底栏收起时显示圆形「回到顶部」按钮，展开或回到顶部时隐藏。\n- 移除信息流卡片的分隔线和描边，保留圆角底色和卡片间距。\n\n## 本次推送的提交\n\n- release(ios): fix home feed and tab bar in 1.8.10 (`ceae9b6`)\n\n---\n\niOS 17+ · 版本 1.8.10 · 提交 `ceae9b6`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.9",
-          "date": "2026-12-14T08:03:43Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.9/cobo_swift-unsigned.ipa",
-          "size": 1389258,
-          "minOSVersion": "17.0",
-          "buildVersion": "38",
-          "localizedDescription": "## 底栏与搜索体验修复\n\n- 修复 iOS 26 底栏收缩后回顶按钮未对齐的问题。\n- 恢复底栏玻璃的系统配色，随浅色和深色模式变化。\n- 修复发现页关闭搜索时，搜索框与热榜之间出现空白并跳动的问题。\n\n## 本次推送的提交\n\n- fix(ios): expose Discover close button only while searching (`0261260`)\n\n---\n\niOS 17+ · 版本 1.8.9 · 提交 `0261260`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.8",
-          "date": "2026-12-14T04:27:50Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.8/cobo_swift-unsigned.ipa",
-          "size": 1376676,
-          "minOSVersion": "17.0",
-          "buildVersion": "36",
-          "localizedDescription": "## 版本更新\n\n- 本次仅更新版本号，功能与 1.8.7 相同。\n\n## 本次推送的提交\n\n- release(ios): prepare version 1.8.8 (`e3dafcf`)\n\n---\n\niOS 17+ · 版本 1.8.8 · 提交 `e3dafcf`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.7",
-          "date": "2026-12-12T17:24:45Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.7/cobo_swift-unsigned.ipa",
-          "size": 1376674,
-          "minOSVersion": "17.0",
-          "buildVersion": "35",
-          "localizedDescription": "## 前台刷新与底栏稳定性修复\n\n- 从其他应用或锁屏返回后，自动刷新首页信息流。\n- 修复应用首次进入前台时误触发重复刷新的情况。\n- 改进自定义底栏状态恢复，并修复切换标签后的信息流刷新问题。\n\n## 本次推送的提交\n\n- release(ios): prepare version 1.8.7 (`5260e44`)\n\n---\n\niOS 17+ · 版本 1.8.7 · 提交 `5260e44`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.6",
-          "date": "2026-12-03T10:51:38Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.6/cobo_swift-unsigned.ipa",
-          "size": 1367417,
-          "minOSVersion": "17.0",
-          "buildVersion": "31",
-          "localizedDescription": "## 图片保存与交互修复\n\n- 支持将微博原图直接保存到系统照片图库，并正确处理照片权限和失败提示。\n- 恢复信息流滚动后的「回到顶部」按钮。\n- 修复评论切换「热门 / 最新」时页面跳回顶部的问题。\n- 进入「发现」后搜索框立即显示，无需先滚动列表。\n\n## 本次推送的提交\n\n- test(ios): 移除不稳定的登录 WebKit 导航测试 (`7e59e32`)\n\n---\n\niOS 17+ · 版本 1.8.6 · 提交 `7e59e32`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.5",
-          "date": "2026-12-02T11:30:28Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.5/cobo_swift-unsigned.ipa",
-          "size": 1342702,
-          "minOSVersion": "17.0",
-          "buildVersion": "27",
-          "localizedDescription": "## 原生底栏\n\n- 整条底栏改用系统标签栏。iOS 26 及以上由系统处理液态玻璃、滚动收起和展开；旧版 iOS 保持标准原生标签栏。\n- 保留标签排序和「发现」或「本地收藏」快捷入口，发微博按钮移到首页右上角。\n- 时间线使用系统下拉刷新，不再使用旧底栏的自定义双击刷新和回顶按钮。\n\n## 本次推送的提交\n\n- test(ios): 修正原生底栏迁移后的 UI 测试 (`4d4c3fa`)\n\n---\n\niOS 17+ · 版本 1.8.5 · 提交 `4d4c3fa`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.4",
-          "date": "2026-12-02T06:41:58Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.4/cobo_swift-unsigned.ipa",
-          "size": 1407944,
-          "minOSVersion": "17.0",
-          "buildVersion": "25",
-          "localizedDescription": "## 信息流和评论\n\n- 加强信息流圆角卡片的边界，浅色和深色模式下都能区分每条微博。\n- 恢复评论和楼中楼的独立圆角卡片。\n- 修正底栏对齐 UI 测试，使用选中标签按钮的位置与「+」按钮比较。\n\n## 本次推送的提交\n\n- fix(ios): 恢复信息流和评论的圆角卡片层次 (`426b251`)\n\n---\n\niOS 17+ · 版本 1.8.4 · 提交 `426b251`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.2",
-          "date": "2026-12-02T02:27:07Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.2/cobo_swift-unsigned.ipa",
-          "size": 1400133,
-          "minOSVersion": "17.0",
-          "buildVersion": "22",
-          "localizedDescription": "## 底栏\n\n- 修复 iOS 26 上底栏标签被玻璃效果遮挡、滚动时背景透出导致图标和文字难以辨认的问题。\n- 固定展开和收起状态的底栏布局尺寸，避免底栏背景变形或覆盖页面内容。\n- 移除左侧快捷按钮的长按菜单，点按直接打开设置中选定的「搜索与发现」或「本地收藏」。\n\n## 本次推送的提交\n\n- fix(ios): 移除底栏快捷按钮的长按菜单 (`fd7f88a`)\n\n---\n\niOS 17+ · 版本 1.8.2 · 提交 `fd7f88a`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-12-01T10:21:57Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.1/cobo_swift-unsigned.ipa",
-          "size": 1404743,
-          "minOSVersion": "17.0",
-          "buildVersion": "20",
-          "localizedDescription": "## 底栏\n\n- 修复展开时底栏胶囊被压扁的问题。标签按系统尺寸布局，两侧圆钮保持对齐。\n- iOS 26 保留原生液态玻璃的收展缩放，以及按压和横拖反馈。\n\n## 本次推送的提交\n\n- fix(ios): 稳定切回已滚动首页时的双击刷新 (`2f992d2`)\n\n---\n\niOS 17+ · 版本 1.8.1 · 提交 `2f992d2`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-12-01T07:26:23Z",
-          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.0/cobo_swift-unsigned.ipa",
-          "size": 1399360,
-          "minOSVersion": "17.0",
-          "buildVersion": "17",
-          "localizedDescription": "## 信息流\n\n- 首页左上角新增「继续上次浏览」。冷启动后可回到上次浏览的频道和微博。如果在新列表中找不到那条微博，会打开保存的正文。\n- 长按首页卡片可隐藏单条微博、屏蔽作者或添加关键词。规则按账号保存在本机，可在「我 → 信息流屏蔽」撤销。\n- 冷启动先展示已有缓存，再联网刷新。从后台切回时保留当前内容。\n\n## 消息与界面\n\n- 「消息 → 互动消息」新增收到的评论、回复，以及微博和评论中的 @。登录后可查看，内容取决于微博桌面接口的访问权限。\n- 底栏和圆钮对齐。iOS 26 使用系统液态玻璃过渡收起及展开底栏。\n- 评论区没有可展示的评论时隐藏「重试」按钮和提示，重新打开微博即可再次加载。\n\n## 本次推送的提交\n\n- feat(ios): 发布 1.8.0，新增续读、信息流屏蔽和互动消息 (`1eae3ac`)\n\n---\n\niOS 17+ · 版本 1.8.0 · 提交 `1eae3ac`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+          "buildVersion": "1",
+          "localizedDescription": "## 品牌焕新与评论区空态修复\n\n- 应用正式更名为 Vei，并启用全新浅色、深色及着色模式图标。原有 Bundle ID 与本地数据目录保持不变，覆盖安装可延续收藏、历史、稍后再看和屏蔽规则。\n- 修复评论区、楼中楼与转发列表无内容时误报载入失败或显示重试的问题，同时保留真实网络错误与登录失效提示。\n\niOS 17+ · 版本 2.0.0 · Build 1\n\nIPA 未签名，需自行签名安装。"
         }
       ]
     },
