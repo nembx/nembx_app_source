@@ -9,10 +9,10 @@
       "description": "使用 SwiftUI 开发的第三方哔哩哔哩客户端，支持首页推荐、动态、视频播放、弹幕与二维码登录。项目与下载来自 https://github.com/Rone89/cilicili 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cilicili.png?v=4cdcfd3f20a2d18a",
       "lastRelease": {
-        "tag": "v2.0.0",
-        "assetId": 813958586,
-        "updatedAt": "2026-11-30T18:44:54Z",
-        "size": 27322877
+        "tag": "v2.2.3",
+        "assetId": 901219827,
+        "updatedAt": "2026-12-18T13:23:51Z",
+        "size": 25320689
       },
       "subtitle": "第三方哔哩哔哩客户端，支持视频、动态与弹幕",
       "iconSource": {
@@ -70,10 +70,10 @@
       "description": "原生 iPhone、iPad 和 Mac 视频播放器，支持 Bangumi 搜索与追番、多视频源及规则订阅、离线收藏与观看历史、DanDanPlay 弹幕、画中画和 AirPlay。基于 Cezzu 开源代码开发，项目与下载来自 https://github.com/nembx/tube 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/tube.png?v=c00a30e48feaf84b",
       "lastRelease": {
-        "tag": "v0.3.12",
-        "assetId": 799706596,
-        "updatedAt": "2026-11-27T08:50:35Z",
-        "size": 7715933
+        "tag": "v0.3.13",
+        "assetId": 909595042,
+        "updatedAt": "2026-12-20T07:45:55Z",
+        "size": 7723242
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/tube/HEAD/app/Tube-iOS/Sources/Assets.xcassets/AppIcon.appiconset/icon-light.png",
@@ -110,10 +110,10 @@
       "description": "使用 SwiftUI 开发的 iPhone 聚合直播应用，支持 B站、虎牙和斗鱼直播推荐与搜索、直播间收藏和历史记录。B站支持原生播放、清晰度与线路切换及实时弹幕；虎牙和斗鱼通过应用内浏览器观看，抖音提供官网入口和直播间链接收藏。项目与下载来自 https://github.com/nembx/JLive 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/jlive.png?v=35ce3bbfdcd1c276",
       "lastRelease": {
-        "tag": "v0.7.7",
-        "assetId": 796413229,
-        "updatedAt": "2026-11-26T15:03:30Z",
-        "size": 14552698
+        "tag": "v0.7.9",
+        "assetId": 902208697,
+        "updatedAt": "2026-12-18T17:27:23Z",
+        "size": 14735881
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/JLive/HEAD/JLive/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -128,17 +128,38 @@
       "developer": "nembx",
       "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
       "description": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
-      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=b0668cc4386967d5",
       "lastRelease": {
-        "tag": "v1.8.4",
-        "assetId": 820982243,
-        "updatedAt": "2026-12-02T06:41:57Z",
-        "size": 1407944
+        "tag": "v1.8.12",
+        "assetId": 911280933,
+        "updatedAt": "2026-12-20T15:29:18Z",
+        "size": 1445011
       },
       "iconSource": {
         "url": "https://raw.githubusercontent.com/nembx/cobo_swift/HEAD/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
         "path": "assets/cobo-swift.png",
         "bundleIdentifier": "com.cobo.app.native"
+      }
+    },
+    {
+      "repo": "liuliuya2333/LiLite",
+      "assetPattern": "*-unsigned.ipa",
+      "latestOnly": true,
+      "name": "轻哩 LiLite",
+      "developer": "liuliuya2333",
+      "subtitle": "第三方哔哩哔哩客户端，支持视频、弹幕与主题装扮",
+      "description": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端，使用 SwiftUI 原生开发，支持视频播放、弹幕、动态、评论、推荐过滤、竖屏刷视频和主题装扮。项目与下载来自 https://github.com/liuliuya2333/LiLite 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/lilite.png?v=2e124b675209bb00",
+      "lastRelease": {
+        "tag": "v1.0.80",
+        "assetId": 889698696,
+        "updatedAt": "2026-12-16T09:35:28Z",
+        "size": 40195621
+      },
+      "iconSource": {
+        "url": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+        "path": "assets/lilite.png",
+        "bundleIdentifier": "com.liuliuya.PiliNative"
       }
     }
   ]

@@ -78,6 +78,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/tube.png?v=c00a30e48feaf84b",
       "versions": [
         {
+          "version": "0.3.13",
+          "date": "2026-12-20T07:45:56Z",
+          "downloadURL": "https://github.com/nembx/tube/releases/download/v0.3.13/Tube-0.3.13-ios-unsigned.ipa",
+          "size": 7723242,
+          "minOSVersion": "17.0",
+          "buildVersion": "42",
+          "localizedDescription": "## 更新内容\n\n### 变更\n\n- 统一窄屏番剧宫格列数切换：分区列表页（「热门番组」、各标签「查看全部」）与搜索结果页\n  接入与追番页一致的右上角三列 / 两列切换开关，共用同一份持久化设置。\n- 登录 Bangumi 后，手机与宽屏追番页默认显示「在看」，可随时切回「全部」或其他收藏状态；\n  空分类下也保留「在看」与「全部」筛选入口，未登录时仍显示全部本地收藏。\n\n### 修复\n\n- 修复窄屏分区页与搜索页骨架屏始终显示两列、加载完成后跳成三列的问题；骨架屏现在严格\n  跟随当前宫格列数与行距，并按列数补满整行占位卡（首屏与分页加载均对齐），卡片标题第二行\n  占位改为按卡宽比例缩放。\n\n## 安装说明\n\n- `*-ios-unsigned.ipa`：未签名，安装前需自行签名（如 Sideloadly / AltStore / 自己的开发者证书）。\n- `*-macos.dmg`：本地 ad-hoc 签名、未公证。首次打开若被拦截，在「系统设置 → 隐私与安全性」里允许，或执行 `xattr -dr com.apple.quarantine /Applications/Tube.app`。\n\n\n**Full Changelog**: https://github.com/nembx/tube/compare/v0.3.12...v0.3.13"
+        },
+        {
           "version": "0.3.12",
           "date": "2026-11-27T08:50:36Z",
           "downloadURL": "https://github.com/nembx/tube/releases/download/v0.3.12/Tube-0.3.12-ios-unsigned.ipa",
@@ -195,6 +204,24 @@
       "localizedDescription": "使用 SwiftUI 开发的 iPhone 聚合直播应用，支持 B站、虎牙和斗鱼直播推荐与搜索、直播间收藏和历史记录。B站支持原生播放、清晰度与线路切换及实时弹幕；虎牙和斗鱼通过应用内浏览器观看，抖音提供官网入口和直播间链接收藏。项目与下载来自 https://github.com/nembx/JLive 。",
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/jlive.png?v=35ce3bbfdcd1c276",
       "versions": [
+        {
+          "version": "0.7.9",
+          "date": "2026-12-18T17:27:25Z",
+          "downloadURL": "https://github.com/nembx/JLive/releases/download/v0.7.9/JLive-0.7.9.ipa",
+          "size": 14735881,
+          "minOSVersion": "17.0",
+          "buildVersion": "16",
+          "localizedDescription": "## 更新内容\n\n- 发布 0.7.9：修复抖音应用内扫码与 App 确认登录，支持分享口令与短链打开直播间 (de53110)\n\n## 安装\n\nIPA 没有签名，需要用 AltStore、SideStore、Sideloadly 或 TrollStore 等工具自行签名后安装。\n"
+        },
+        {
+          "version": "0.7.8",
+          "date": "2026-12-08T14:46:41Z",
+          "downloadURL": "https://github.com/nembx/JLive/releases/download/v0.7.8/JLive-0.7.8.ipa",
+          "size": 14616446,
+          "minOSVersion": "17.0",
+          "buildVersion": "15",
+          "localizedDescription": "## 更新内容\n\n- 发布 0.7.8：新增抖音应用内登录页并支持抖音直播间搜索 (26dea43)\n\n## 安装\n\nIPA 没有签名，需要用 AltStore、SideStore、Sideloadly 或 TrollStore 等工具自行签名后安装。\n"
+        },
         {
           "version": "0.7.7",
           "date": "2026-11-26T15:03:31Z",
@@ -323,13 +350,13 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cilicili.png?v=4cdcfd3f20a2d18a",
       "versions": [
         {
-          "version": "2.0",
-          "date": "2026-11-30T18:44:55Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
-          "size": 27322877,
+          "version": "2.2.3",
+          "date": "2026-12-18T13:23:52Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+          "size": 25320689,
           "minOSVersion": "26.1",
-          "buildVersion": "234",
-          "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放期无效重绘，历史/收藏/稍后再看改为按需懒加载。\n\n### 产物校验\n- 未签名 Release IPA：`bili-release-unsigned.ipa`（Bundle ID: `com.rayc.cilicili`）\n- SHA-256：`4b79143ab0b0028c5cc51b1c610b7b1d717258cf710d0dfe15b50cb7df266761`\n"
+          "buildVersion": "1040",
+          "localizedDescription": "## v2.2.3 更新说明（Build 1040）\n\n本版本在 `v2.2.2`（Build `1023`）基础上聚焦 **点播与直播全链路加载提速**、**合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复**、**个人空间「投稿」分类查看** 以及 **每日必看性能与体验精修**，累计合入 Build `1024`–`1040` 共 17 个迭代构建。\n\n---\n\n### 一、点播与直播全链路加载提速\n\n- **直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）**：\n  - 新增 `LiveHLSLocalPrefetchProxy` 本地回环 fMP4 预取代理与多节点熔断追踪（`LiveHLSNodeHealthTracker`）。\n  - 探活（`LiveStreamCandidateFastProber`）与本地预取代理共享持久化 `URLSession` 连接池（`URLSessionLiveHLSFetcher.shared`），消除重复 DNS + TCP + TLS 冷握手。\n  - 探活胜出后**零丢弃复用 `.m3u8` 播放列表**，并在点击进入直播间的过渡动画期提前并发预取 `EXT-X-MAP`（`init.mp4`）与末尾 3 个 `.m4s` 分片；`AVPlayer` 首帧请求直接从内存 `<1ms` 秒回。\n  - 直播取流 `fetchLiveStreamInfo` 升级为 `web` -> `android` 错峰对冲策略，保留 HEVC 线路并降低弱网并发竞争。\n- **点播代理与多阶段调度升级**：\n  - 新增代理层中途假死断点续传、全周期 Deadline 对冲、三级优先级调度队列与按需多节点分块并行下载，明显改善拖动与弱网起播体验。\n\n---\n\n### 二、选集体验升级与观看记录番剧链路修复\n\n- **合集 / 分P / 番剧选集 Apple HIG 重构**：\n  - 详情页选集入口卡升级为双行卡片：首行展示真实合集名与 WCAG 达标进度徽章，次行支持「上一集 / 下一集」快捷切换。\n  - 选集弹窗新增多章节横向切换胶囊、顶部单行无标题 Liquid Glass 搜索栏（与关闭、`定位当前`、`正/倒序` 同行排布）、单色「定位当前」按钮以及封面底部 3pt 本机已看进度条。\n- **观看记录打开番剧完整修复**：\n  - 通过 `/x/web-interface/view` 返回的 `redirect_url`（`/bangumi/play/ep...`）自动还原 PGC 身份，并避免将普通合集顶层 `season_id` 误判为番剧；详情升级为 PGC 后即时取消无效推荐加载并切换为番剧分集区。\n  - 番剧进度上报升级为 `type=4` 并附带 `epid` / `sid`；同时引入老观看记录标签/官方账号预判与本机 `bvid -> PGC` 持久缓存，实现从观看记录打开已看番剧 **0ms 首帧即展示紧凑「分集」占位卡片**，消除普通投稿相关推荐闪烁与「暂无相关推荐」。\n\n---\n\n### 三、个人空间与每日必看优化\n\n- **个人空间「投稿」分类查看与底栏修复**：\n  - 支持在 UP 主空间「投稿」Tab 下按 **视频 / 充电专属 / 图文 / 合集 / 系列** 分类筛选浏览，支持充电专属角标叠加、独立分页排序与直达原生图文阅读页。\n  - 修复个人空间底部工具栏分段切换器溢出折叠为更多按钮的问题。\n- **每日必看性能根治与双页重构**：\n  - 根治「我的标签画像」与「每周观看周报」因高频同步磁盘 JSON 解码导致的卡顿（引入内存缓存 + 后台防抖落盘 + 异步快照），并完成 Apple HIG 双页布局重构。\n  - 移除每日必看定时提醒功能及历史提醒配置。\n\n---\n\n### 四、播放器交互与设置备份修复\n\n- **长按一键三连同步**：长按点赞触发一键三连后，再点击收藏按钮拉起收藏夹弹窗可正确同步最新收藏状态。\n- **横屏全屏隐藏系统音量条**：将未裁剪的 `MPVolumeView` 锚定到窗口，彻底隐藏横屏全屏上下滑调节音量时弹出的系统音量 HUD。\n- **设置备份导入导出修复**：修复导出 JSON 备份文件在 iOS 系统文件管理器中无法选中的问题，新增 UIKit `asCopy` 选择器、本地备份目录管理与剪贴板恢复支持。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`3c0907b2`（`main` 分支，标签 `v2.2.3`）\n- **应用版本**：`2.2.3`（Build `1040`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`24.15 MiB` / `25,320,689` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.3-source.zip`（`18.11 MiB` / `18,987,194` bytes；基于标签 `v2.2.3` / `3c0907b2` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86  bili-release-unsigned.ipa\nd20c619833b5bf7e1200612d7f7d4ef6a39d68167b229757936fe2ed04ea65db  cilicili-v2.2.3-source.zip\n```\n"
         }
       ]
     },
@@ -339,8 +366,80 @@
       "developerName": "nembx",
       "subtitle": "原生 Swift 微博客户端，支持续读、信息流屏蔽和互动消息",
       "localizedDescription": "基于 Costben/COBO 开发的原生 Swift / SwiftUI 微博客户端，支持浏览推荐与关注时间线、继续上次浏览、屏蔽作者或关键词，以及查看评论、回复和提及。项目与下载来自 https://github.com/nembx/cobo_swift 。",
-      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=640146a857f0c08b",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/cobo-swift.png?v=b0668cc4386967d5",
       "versions": [
+        {
+          "version": "1.8.12",
+          "date": "2026-12-20T15:29:20Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.12/cobo_swift-unsigned.ipa",
+          "size": 1445011,
+          "minOSVersion": "17.0",
+          "buildVersion": "44",
+          "localizedDescription": "## 信息流滚动性能、回顶按钮响应与评论区翻页修复\n\n- 优化信息流卡片渲染与图片/表情管线：移除卡片整树离屏阴影与列表项多余布局测量，隔离滚动与底栏几何状态并改为后台并行解码与同步缓存命中，提升滑动帧率。\n- 以 `CALayer` KVO 监听替代底栏 30fps 轮询，并在系统底栏开始收起时立即切入紧凑态，显著缩短「回到顶部」按钮出现延迟。\n- 修复评论区、楼中楼与转发列表滑到底部后误报「载入失败」的问题：首屏已达总条数或单页上限时不再发多余翻页请求，正确结束尾页空响应，同时保留真实错误与登录失效提示。\n\n## 本次推送的提交\n\n- release(ios): improve feed scroll, top button latency, and comment pagination in 1.8.12 (`e58968e`)\n\n---\n\niOS 17+ · 版本 1.8.12 · 提交 `e58968e`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.11",
+          "date": "2026-12-20T06:26:14Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.11/cobo_swift-unsigned.ipa",
+          "size": 1425737,
+          "minOSVersion": "17.0",
+          "buildVersion": "43",
+          "localizedDescription": "## 首页信息流、回顶对齐与卡片样式修复\n\n- 实时读取原生底栏缩起后的圆钮几何，使右侧圆形「回到顶部」按钮与左侧缩起底栏严格水平对齐且尺寸对称。\n- 切换「推荐／关注」频道不再触发刷新，保留各频道已加载列表；支持双击底部「微博」标签或当前频道分段触发手动刷新，保留重返前台时的自动刷新。\n- 修复信息流卡片外层修饰导致列表分组底色与无分隔线失效的问题，恢复浅色与深色模式下的卡片层次、引用块对比度与底部操作分隔线。\n\n## 本次推送的提交\n\n- fix(ios): align compact tab accessory and search drawer (`1e86154`)\n- release(ios): prepare version 1.8.8 (`bbfffac`)\n- merge: resolve 1.8.9 conflicts (`25024bd`)\n- Merge remote-tracking branch 'origin/main' (`5c2e12c`)\n- release(ios): fix scroll-to-top alignment, feed refresh, and cards in 1.8.11 (`b974ae3`)\n\n---\n\niOS 17+ · 版本 1.8.11 · 提交 `b974ae3`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.10",
+          "date": "2026-12-15T04:27:28Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.10/cobo_swift-unsigned.ipa",
+          "size": 1398162,
+          "minOSVersion": "17.0",
+          "buildVersion": "39",
+          "localizedDescription": "## 首页信息流与底栏修复\n\n- 恢复「推荐／关注」分段控件的原生浅色和深色外观。\n- 改进下拉刷新和从后台返回时的首页刷新；请求失败时保留已加载的微博。\n- 在支持收起底栏的 iPhone 上，底栏收起时显示圆形「回到顶部」按钮，展开或回到顶部时隐藏。\n- 移除信息流卡片的分隔线和描边，保留圆角底色和卡片间距。\n\n## 本次推送的提交\n\n- release(ios): fix home feed and tab bar in 1.8.10 (`ceae9b6`)\n\n---\n\niOS 17+ · 版本 1.8.10 · 提交 `ceae9b6`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.9",
+          "date": "2026-12-14T08:03:43Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.9/cobo_swift-unsigned.ipa",
+          "size": 1389258,
+          "minOSVersion": "17.0",
+          "buildVersion": "38",
+          "localizedDescription": "## 底栏与搜索体验修复\n\n- 修复 iOS 26 底栏收缩后回顶按钮未对齐的问题。\n- 恢复底栏玻璃的系统配色，随浅色和深色模式变化。\n- 修复发现页关闭搜索时，搜索框与热榜之间出现空白并跳动的问题。\n\n## 本次推送的提交\n\n- fix(ios): expose Discover close button only while searching (`0261260`)\n\n---\n\niOS 17+ · 版本 1.8.9 · 提交 `0261260`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.8",
+          "date": "2026-12-14T04:27:50Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.8/cobo_swift-unsigned.ipa",
+          "size": 1376676,
+          "minOSVersion": "17.0",
+          "buildVersion": "36",
+          "localizedDescription": "## 版本更新\n\n- 本次仅更新版本号，功能与 1.8.7 相同。\n\n## 本次推送的提交\n\n- release(ios): prepare version 1.8.8 (`e3dafcf`)\n\n---\n\niOS 17+ · 版本 1.8.8 · 提交 `e3dafcf`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.7",
+          "date": "2026-12-12T17:24:45Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.7/cobo_swift-unsigned.ipa",
+          "size": 1376674,
+          "minOSVersion": "17.0",
+          "buildVersion": "35",
+          "localizedDescription": "## 前台刷新与底栏稳定性修复\n\n- 从其他应用或锁屏返回后，自动刷新首页信息流。\n- 修复应用首次进入前台时误触发重复刷新的情况。\n- 改进自定义底栏状态恢复，并修复切换标签后的信息流刷新问题。\n\n## 本次推送的提交\n\n- release(ios): prepare version 1.8.7 (`5260e44`)\n\n---\n\niOS 17+ · 版本 1.8.7 · 提交 `5260e44`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.6",
+          "date": "2026-12-03T10:51:38Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.6/cobo_swift-unsigned.ipa",
+          "size": 1367417,
+          "minOSVersion": "17.0",
+          "buildVersion": "31",
+          "localizedDescription": "## 图片保存与交互修复\n\n- 支持将微博原图直接保存到系统照片图库，并正确处理照片权限和失败提示。\n- 恢复信息流滚动后的「回到顶部」按钮。\n- 修复评论切换「热门 / 最新」时页面跳回顶部的问题。\n- 进入「发现」后搜索框立即显示，无需先滚动列表。\n\n## 本次推送的提交\n\n- test(ios): 移除不稳定的登录 WebKit 导航测试 (`7e59e32`)\n\n---\n\niOS 17+ · 版本 1.8.6 · 提交 `7e59e32`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
+        {
+          "version": "1.8.5",
+          "date": "2026-12-02T11:30:28Z",
+          "downloadURL": "https://github.com/nembx/cobo_swift/releases/download/v1.8.5/cobo_swift-unsigned.ipa",
+          "size": 1342702,
+          "minOSVersion": "17.0",
+          "buildVersion": "27",
+          "localizedDescription": "## 原生底栏\n\n- 整条底栏改用系统标签栏。iOS 26 及以上由系统处理液态玻璃、滚动收起和展开；旧版 iOS 保持标准原生标签栏。\n- 保留标签排序和「发现」或「本地收藏」快捷入口，发微博按钮移到首页右上角。\n- 时间线使用系统下拉刷新，不再使用旧底栏的自定义双击刷新和回顶按钮。\n\n## 本次推送的提交\n\n- test(ios): 修正原生底栏迁移后的 UI 测试 (`4d4c3fa`)\n\n---\n\niOS 17+ · 版本 1.8.5 · 提交 `4d4c3fa`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        },
         {
           "version": "1.8.4",
           "date": "2026-12-02T06:41:58Z",
@@ -376,6 +475,26 @@
           "minOSVersion": "17.0",
           "buildVersion": "17",
           "localizedDescription": "## 信息流\n\n- 首页左上角新增「继续上次浏览」。冷启动后可回到上次浏览的频道和微博。如果在新列表中找不到那条微博，会打开保存的正文。\n- 长按首页卡片可隐藏单条微博、屏蔽作者或添加关键词。规则按账号保存在本机，可在「我 → 信息流屏蔽」撤销。\n- 冷启动先展示已有缓存，再联网刷新。从后台切回时保留当前内容。\n\n## 消息与界面\n\n- 「消息 → 互动消息」新增收到的评论、回复，以及微博和评论中的 @。登录后可查看，内容取决于微博桌面接口的访问权限。\n- 底栏和圆钮对齐。iOS 26 使用系统液态玻璃过渡收起及展开底栏。\n- 评论区没有可展示的评论时隐藏「重试」按钮和提示，重新打开微博即可再次加载。\n\n## 本次推送的提交\n\n- feat(ios): 发布 1.8.0，新增续读、信息流屏蔽和互动消息 (`1eae3ac`)\n\n---\n\niOS 17+ · 版本 1.8.0 · 提交 `1eae3ac`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+        }
+      ]
+    },
+    {
+      "name": "轻哩 LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "第三方哔哩哔哩客户端，支持视频、弹幕与主题装扮",
+      "localizedDescription": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端，使用 SwiftUI 原生开发，支持视频播放、弹幕、动态、评论、推荐过滤、竖屏刷视频和主题装扮。项目与下载来自 https://github.com/liuliuya2333/LiLite 。",
+      "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/lilite.png?v=2e124b675209bb00",
+      "tintColor": "3F8DF5",
+      "versions": [
+        {
+          "version": "1.0.80",
+          "date": "2026-12-16T09:35:29Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+          "size": 40195621,
+          "minOSVersion": "17.0",
+          "buildVersion": "105",
+          "localizedDescription": "### 新功能\n\n- 首页 ASMR 频道（默认不显示，在 设置 › 外观与布局 › 导航布局 › 首页频道 里添加）：\n  - 顶上是「全部收听」「随机」「定时关闭」和频道内搜索（搜 UP 主、触发音）；定时关闭开着时按钮上显示剩余时间。\n  - 按触发音分类：推荐、助眠、耳语、敲击、口腔音、采耳、按摩、翻书、心跳、情景、白噪音；可按综合、最多播放、最新发布、最多收藏排序，按时长筛选。\n  - 自动去掉和 ASMR 无关的视频（游戏实况、翻唱、测评之类），充电专属（只能试听）的不显示。\n  - 点一下视频，就以听视频的方式从这一条开始连着听当前列表，锁屏也不停；正在听的那条封面角上显示「收听中」。长按或 ⋮ 菜单里可以「看视频」「加入待播」。\n  - iPad 和 iPhone Duo 展开时按首页推荐那样的卡片排列。\n\n### 改进\n\n- 听视频起播更快：从头播时音频的索引和开头一次取回；在 Wi-Fi 下会预先取好前后各一个，切过去基本不用等（走流量、低数据模式不预取）。手机 Wi-Fi 实测点下到出声：视频页切听视频约 0.6–0.9 秒，自动连播到下一 P 约 0.5 秒。\n- 视频页播放器下面那排按钮换成官方的图标：字幕是「CC」框（开着字幕时是实心的），全屏是四角框，播放/暂停也换成官方那套。\n- iPhone Duo 展开竖着拿时，视频页（含番剧）收起状态栏，画面和弹幕顶到屏幕最上面，不再空着一条黑带。\n\n### 修复\n\n- 下拉刷新拉得远一点时，列表会上下抽一下（各个列表页都有）；刷新很快就回来时，收回刷新图标那一下也会跳。\n- 1.0.79 起在 App 里看视频时灵动岛一直显示正在播放：撤回了「前台播放也登记到控制中心和锁屏」，改回 1.0.78 的样子（开着后台播放离开 App 后才出现）。1.0.79 说明里关于杜比全景声空间音频（GitHub #55）的那条推测也随之作废。\n- 系统内核播放时，视频需要转码的情况下偶发的闪退。这是偶发问题，本机没能再次复现，是按崩溃日志做的修复。\n- 听视频页点「下一首」时，偶尔整个页面会收起来。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n"
         }
       ]
     }
