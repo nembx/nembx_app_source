@@ -369,13 +369,13 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/vei.png?v=b0668cc4386967d5",
       "versions": [
         {
-          "version": "2.0.0",
-          "date": "2026-12-21T15:32:51Z",
-          "downloadURL": "https://github.com/nembx/Vei/releases/download/v2.0.0/Vei-unsigned.ipa",
-          "size": 5750297,
+          "version": "2.0.1",
+          "date": "2026-12-23T14:32:26Z",
+          "downloadURL": "https://github.com/nembx/Vei/releases/download/v2.0.1/Vei-unsigned.ipa",
+          "size": 5749236,
           "minOSVersion": "17.0",
-          "buildVersion": "45",
-          "localizedDescription": "## 品牌焕新与评论区空态修复\n\n- 应用正式更名为 **Vei**（原 `cobo_swift`），并启用全新浅色、深色及着色模式应用图标；保留原有 Bundle ID 与本地数据目录，覆盖安装可直接延续收藏、历史、稍后再看与屏蔽规则。\n- 修复微博评论区（热门 / 最新）、楼中楼与转发列表在没有内容时首屏误报「载入失败」或显示「重试」的问题，正确展示空状态提示，同时保留真实网络错误与登录失效提示。\n\n## 本次推送的提交\n\n- release(ios): rename app to Vei, update app icon, and fix empty comments in 2.0.0 (`f584976`)\n\n---\n\niOS 17+ · 版本 2.0.0 · 提交 `f584976`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
+          "buildVersion": "46",
+          "localizedDescription": "## 首页防误刷新与底栏回顶按钮状态修复\n\n- 移除从后台或熄屏锁屏返回前台时的首页信息流自动刷新，保留当前浏览内容与位置；仍支持下拉、双击底部「微博」标签或双击当前频道分段手动刷新。\n- 修复在底栏收起并显示「回到顶部」按钮时进入微博正文再返回主页后，「回到顶部」按钮与展开后的底栏同时重叠显示的问题。\n\n## 本次推送的提交\n\n- release(ios): disable foreground auto-refresh and fix scroll-to-top state after detail in 2.0.1 (`dbd82e7`)\n\n---\n\niOS 17+ · 版本 2.0.1 · 提交 `dbd82e7`\n\nIPA 未签名，需自行签名安装。dSYM 用于解析崩溃日志，SHA256SUMS 用于校验下载。\n"
         }
       ]
     },
