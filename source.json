@@ -16,6 +16,15 @@
       "iconURL": "https://raw.githubusercontent.com/nembx/nembx_app_source/main/assets/tiebalite.png?v=7924103d094f3489",
       "versions": [
         {
+          "version": "3.0",
+          "date": "2026-12-27T09:35:48Z",
+          "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v3.0/TiebaLite-v3.0.ipa",
+          "size": 6591185,
+          "minOSVersion": "17.0",
+          "buildVersion": "7",
+          "localizedDescription": "**Full Changelog**: https://github.com/toamdou/TiebaLite-IOS/compare/v2.2.0...v3.0"
+        },
+        {
           "version": "2.2.0",
           "date": "2026-10-22T11:11:42Z",
           "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v2.2.0/TiebaLite-v2.2.0.ipa",
